@@ -1,0 +1,12 @@
+.aside {
+  box-sizing: border-box;
+  border-radius: 8px;
+  background: #171d1f;
+  padding: 32px 32px !important;
+  width: 200px;
+}
+
+.aside img {
+  width: 100%;
+  height: auto;
+}
